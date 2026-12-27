@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="How Mermaid Studio renders diagrams in your browser, stores source in Confluence Cloud and handles exports, retention and security reports.">
+  <title>Mermaid Studio Privacy &amp; Security Policy</title>
+  <style>
+    :root{color-scheme:light dark;--paper:#f7f9ff;--ink:#151d3c;--text:#394967;--line:#d4def0;--link:#344fc5;--panel:#fff}
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--paper);color:var(--text);font:1rem/1.65 system-ui,sans-serif}
+    .wrap{max-width:66rem;margin:auto;padding-inline:clamp(1.2rem,5vw,3.5rem)}
+    header{color:#ecf3ff;background:radial-gradient(ellipse at 90% 12%,#33316e,transparent 68%),#101736;padding:2rem 0 3rem}
+    .brand,.flow{display:flex;align-items:center;gap:.8rem;font-weight:650}
+    .brand{letter-spacing:-.025em;font-size:1.12rem}
+    h1,h2,p{margin:0}
+    h1{font-size:clamp(2.1rem,5.5vw,3.95rem);line-height:1.08;letter-spacing:-.045em;max-width:17ch;margin:2rem 0 1.2rem}
+    header p{font-size:1.1rem;max-width:60ch;color:#cbd9f9}
+    .flow{margin-top:2rem;flex-wrap:wrap;font-size:.9rem;color:#9af7fc}
+    .flow span{padding:.35rem .7rem;border:1px solid #435483;border-radius:.5rem}
+    .flow b{font-weight:400;color:#bcb5ff}
+    main{display:grid;grid-template-columns:13rem 1fr;gap:3rem;padding-block:3rem}
+    nav{display:grid;gap:.65rem;align-self:start;font-size:.95rem}
+    a{color:var(--link);text-decoration-thickness:1px;text-underline-offset:.25em}
+    a:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+    article{min-width:0}
+    section{padding:1.65rem 0;border-top:1px solid var(--line);scroll-margin-top:1rem}
+    section:first-child{border-top:0;padding-top:0}
+    h2{color:var(--ink);font-size:1.36rem;letter-spacing:-.025em;line-height:1.3}
+    section p{margin-top:.75rem}
+    #contact{background:var(--panel);border:1px solid var(--line);border-radius:1rem;padding:1.4rem}
+    footer{font-size:.875rem;padding-block:1.5rem;border-top:1px solid var(--line)}
+    @media(max-width:48rem){main{grid-template-columns:1fr;gap:2rem;padding-block:2rem}nav{display:flex;flex-wrap:wrap;gap:.6rem 1rem}.flow{gap:.4rem;font-size:.8rem}}
+    @media(prefers-color-scheme:dark){:root{--paper:#101529;--ink:#fff;--text:#cbd4eb;--line:#364262;--link:#9cceff;--panel:#1a2341}}
+    @media print{header,body,#contact{background:white;color:black}header p,h2,.flow,.flow b{color:black}nav,.flow,footer{display:none}main{display:block}section{break-inside:avoid}}
+  </style>
+</head>
+<body id="top">
+  <header>
+    <div class="wrap">
+      <div class="brand">
+        <svg width="38" height="38" viewBox="0 0 40 40" aria-hidden="true">
+          <path d="M20 17C20 25 9 19 9 29M20 17C20 25 31 19 31 29" fill="none" stroke="#9aedff" stroke-width="3"/>
+          <path d="M20 3L27 10L20 17L13 10Z" stroke="#64ecff" stroke-width="3.5" stroke-linejoin="round" fill="none"/>
+          <rect x="3" y="27" width="12" height="10" rx="3" fill="#64ecff"/>
+          <rect x="25" y="27" width="12" height="10" rx="3" fill="#b69aff"/>
+        </svg>
+        Mermaid Studio
+      </div>
+      <h1>Privacy &amp; Security Policy</h1>
+      <p>Your browser draws the diagram. Confluence Cloud keeps the source with the page. Mermaid Studio sends no data to external servers.</p>
+      <div class="flow" aria-label="Data flow">
+        <span>Browser preview</span><b aria-hidden="true">↔</b><span>Confluence page</span><b aria-hidden="true">→</b><span>Forge export</span>
+      </div>
+    </div>
+  </header>
+  <main class="wrap">
+    <nav aria-label="Policy sections">
+      <a href="#data">Data we use</a>
+      <a href="#storage">Access &amp; residency</a>
+      <a href="#sharing">External services</a>
+      <a href="#exports">Exports &amp; links</a>
+      <a href="#retention">Retention &amp; deletion</a>
+      <a href="#security">Security controls</a>
+      <a href="#contact">Contact &amp; reports</a>
+    </nav>
+    <article>
+      <section id="data">
+        <h2>What the macro uses</h2>
+        <p>This statement covers Mermaid Studio — Crisp SVG Diagrams for Confluence Cloud. The macro uses the Mermaid text you enter, an optional title and display settings. Labels and URLs can contain personal or confidential information. Only include material that everyone with page access may see.</p>
+        <p>Confluence supplies the macro configuration. The app uses the page theme to match your display and the Forge license status to determine whether editing is available. It does not ask for your password, API token or a separate account.</p>
+      </section>
+      <section id="storage">
+        <h2>Who can see a diagram and where it lives</h2>
+        <p>The only persistent copy of the source kept by the app is in the page’s native Confluence macro parameters. Page permissions govern access, including access to the underlying source. To restrict viewing or editing, change the page or space permissions in Confluence.</p>
+        <p>Saved diagrams inherit the customer’s Confluence data residency settings for in-scope page content. There is no separate database, Forge storage record, backup service or region to configure with the publisher.</p>
+      </section>
+      <section id="sharing">
+        <h2>No external processing or tracking</h2>
+        <p>Mermaid Studio bundles its renderer with the app and draws SVG in your browser. The app uses no external servers, CDNs or third-party APIs and engages no third-party sub-processors for diagram data. App processing stays within the browser and Atlassian’s trust boundary.</p>
+        <p>The app sets no cookies and includes no tracking, analytics, telemetry or advertising. It does not sell diagram data or send it to AI services. Atlassian manages its own platform services and session cookies. The public site hosting this notice is separate from the macro and receives no diagrams from it.</p>
+      </section>
+      <section id="exports">
+        <h2>What happens when you export or follow a link</h2>
+        <p>SVG and 2× PNG downloads are created locally. Copying source places text on your clipboard. You control these copies and any subsequent sharing. Confluence page restrictions do not travel with a downloaded file.</p>
+        <p>The Atlassian Document Format (ADF) export function runs on Atlassian-hosted Forge compute. Confluence renders the diagram for PDF. Word exports and page history can show the underlying Mermaid text as a code block.</p>
+        <p>Diagram links open only when you choose them. Your browser then visits the specified HTTP or HTTPS address. That destination can receive the URL and ordinary browser request information under its own privacy practices. Do not put secrets in links.</p>
+      </section>
+      <section id="retention">
+        <h2>How to correct or remove data</h2>
+        <p>Edit the macro to correct the source, or remove it and publish the page to remove it from the current version. Earlier versions, trash, backups and retention requirements follow your organization’s Confluence lifecycle. Ask your Confluence administrator about permanent deletion or access requests.</p>
+        <p>A lapsed license makes diagrams read-only. Uninstalling the app does not erase page content. The publisher keeps no additional diagram copy and has no separate retention period to extend or shorten.</p>
+      </section>
+      <section id="security">
+        <h2>Security controls</h2>
+        <p>Mermaid Studio uses Atlassian Forge with no Confluence API permission scopes and no external egress permissions. Atlassian manages encryption in transit and at rest for the hosted services. The sole inline-style permission allows diagram styling.</p>
+        <p>Mermaid runs in strict mode with HTML labels disabled. The app sanitizes the SVG after rendering, removes embedded HTML containers and limits link navigation to HTTP and HTTPS through Forge.</p>
+      </section>
+      <section id="contact">
+        <h2>Privacy questions and security reports</h2>
+        <p>Contact the publisher privately through the Support tab of the Mermaid Studio Marketplace listing. For suspected vulnerabilities, use the security contact in its Privacy &amp; Security tab. Include the affected feature and steps to reproduce with a fictional diagram. Please omit credentials, personal information and real page content.</p>
+      </section>
+    </article>
+  </main>
+  <footer class="wrap">Mermaid Studio for Confluence Cloud &nbsp;·&nbsp; <a href="#top">Back to top</a></footer>
+</body>
+</html>
